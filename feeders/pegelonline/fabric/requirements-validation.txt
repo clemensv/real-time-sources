@@ -1,2 +1,2 @@
-fastavro>=1.9.4,<2
+fastavro>=1.13.1,<2
 pytest>=8
