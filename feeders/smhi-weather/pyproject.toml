@@ -20,7 +20,7 @@ dependencies = [
     "cloudevents>=1.10.1,<2.0.0",
     "confluent-kafka>=2.16.2",
     "dataclasses_json>=0.6.7",
-    "idna>=3.21",
+    "idna>=3.22",
     "requests>=2.34.2",
     "urllib3>=2.8.1",
     "smhi_weather_core",
